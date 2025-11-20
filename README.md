@@ -1,6 +1,6 @@
 ** not completed!!! **
 
-. **ros this bot can't work.**
+**ros this bot can't work.**
 
 ## install url
 
